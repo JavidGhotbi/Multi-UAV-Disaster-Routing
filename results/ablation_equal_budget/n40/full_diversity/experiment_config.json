@@ -1,0 +1,26 @@
+{
+    "configuration": "full_diversity",
+    "instance": "data\\instances\\instance_40.json",
+    "algorithm_parameters": {
+        "population_size": 50,
+        "generations": 150,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.1,
+        "decoder": "deterministic",
+        "track_diversity": true,
+        "preserve_route_diversity": true,
+        "inject_immigrants": true
+    },
+    "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+    ]
+}

@@ -1,0 +1,10 @@
+﻿selection_id,configuration,preference,seed,solution_index,stored_makespan_min,recomputed_makespan_min,makespan_matches,stored_weighted_arrival,recomputed_weighted_arrival,weighted_arrival_matches,stored_total_energy_wh,recomputed_total_energy_wh,energy_matches,route_validation_passed,all_checks_passed
+standard_makespan_priority,standard,makespan_priority,9,1,100.51749304766344,100.51749304766344,True,5772.370162995484,5772.370162995484,True,2125.254135524602,2125.254135524602,True,True,True
+standard_weighted_arrival_priority,standard,weighted_arrival_priority,6,1,111.4211306813852,111.4211306813852,True,4223.06699448207,4223.06699448207,True,2223.1585165818606,2223.1585165818606,True,True,True
+standard_balanced,standard,balanced,3,1,103.72633401022087,103.72633401022087,True,4351.059199339257,4351.059199339257,True,2182.7433937166684,2182.7433937166684,True,True,True
+uniqueness_only_makespan_priority,uniqueness_only,makespan_priority,7,2,100.10305149952234,100.10305149952234,True,5327.373679178215,5327.373679178215,True,2125.5625752891656,2125.5625752891656,True,True,True
+uniqueness_only_weighted_arrival_priority,uniqueness_only,weighted_arrival_priority,3,2,109.5299140323166,109.5299140323166,True,4176.441177641628,4176.441177641628,True,2236.8622057056787,2236.8622057056787,True,True,True
+uniqueness_only_balanced,uniqueness_only,balanced,2,6,102.57982276988551,102.57982276988551,True,4462.766786900165,4462.766786900165,True,2126.8514071753975,2126.8514071753975,True,True,True
+full_diversity_makespan_priority,full_diversity,makespan_priority,7,1,100.55862707662122,100.55862707662122,True,5210.6307694142615,5210.6307694142615,True,2110.0908367754173,2110.0908367754173,True,True,True
+full_diversity_weighted_arrival_priority,full_diversity,weighted_arrival_priority,6,2,109.88701062307612,109.88701062307612,True,4204.4638265222775,4204.4638265222775,True,2229.8454756971164,2229.8454756971164,True,True,True
+full_diversity_balanced,full_diversity,balanced,8,3,102.80922856865729,102.80922856865729,True,4646.141600801562,4646.141600801562,True,2114.7359703891184,2114.7359703891184,True,True,True

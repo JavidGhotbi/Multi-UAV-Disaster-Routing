@@ -1,0 +1,10 @@
+﻿selection_id,configuration,preference,seed,solution_index,stored_makespan_min,recomputed_makespan_min,makespan_matches,stored_weighted_arrival,recomputed_weighted_arrival,weighted_arrival_matches,stored_total_energy_wh,recomputed_total_energy_wh,energy_matches,route_validation_passed,all_checks_passed
+standard_makespan_priority,standard,makespan_priority,4,1,117.56105838805111,117.56105838805111,True,11617.971199138969,11617.971199138969,True,3883.710434907552,3883.710434907552,True,True,True
+standard_weighted_arrival_priority,standard,weighted_arrival_priority,2,21,127.8102727777147,127.8102727777147,True,7262.413777202197,7262.413777202197,True,4103.9760731752785,4103.9760731752785,True,True,True
+standard_balanced,standard,balanced,5,2,118.92846182373127,118.92846182373127,True,8267.113346103968,8267.113346103968,True,3922.503631316999,3922.503631316999,True,True,True
+uniqueness_only_makespan_priority,uniqueness_only,makespan_priority,3,1,117.2333340582082,117.2333340582082,True,8777.98715160895,8777.98715160895,True,3883.454026633867,3883.454026633867,True,True,True
+uniqueness_only_weighted_arrival_priority,uniqueness_only,weighted_arrival_priority,3,2,126.46500550836964,126.46500550836964,True,7242.858478938713,7242.858478938713,True,4068.7656156160638,4068.7656156160638,True,True,True
+uniqueness_only_balanced,uniqueness_only,balanced,8,2,119.91246027466471,119.91246027466471,True,7448.17502575468,7448.17502575468,True,3882.214325955379,3882.214325955379,True,True,True
+full_diversity_makespan_priority,full_diversity,makespan_priority,8,1,117.98516623437976,117.98516623437976,True,9243.966919698718,9243.966919698718,True,3936.223147810943,3936.223147810943,True,True,True
+full_diversity_weighted_arrival_priority,full_diversity,weighted_arrival_priority,3,2,124.20235829257166,124.20235829257166,True,7178.094373674842,7178.094373674842,True,4113.852081740097,4113.852081740097,True,True,True
+full_diversity_balanced,full_diversity,balanced,3,5,120.10035937642057,120.10035937642057,True,8088.477833752419,8088.477833752419,True,3987.1097521612724,3987.1097521612724,True,True,True

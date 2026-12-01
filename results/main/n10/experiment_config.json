@@ -1,0 +1,38 @@
+{
+    "experiment": "main",
+    "instance_path": "data\\instances\\instance_small.json",
+    "instance_parameters": {
+        "num_points": 10,
+        "num_drones": 2,
+        "area_size_km": 10,
+        "capacity_kg": 10,
+        "speed_kmh": 60,
+        "average_power_w": 500,
+        "battery_wh": 150,
+        "loading_time_min": 5,
+        "service_time_min": 3,
+        "seed": 42
+    },
+    "algorithm_parameters": {
+        "population_size": 50,
+        "generations": 100,
+        "crossover_rate": 0.9,
+        "mutation_rate": 0.1,
+        "decoder": "deterministic",
+        "track_diversity": true,
+        "preserve_route_diversity": true,
+        "inject_immigrants": false
+    },
+    "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+    ]
+}
