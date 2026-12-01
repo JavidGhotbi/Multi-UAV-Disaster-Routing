@@ -1,0 +1,10 @@
+﻿selection_id,configuration,preference,seed,solution_index,stored_makespan_min,recomputed_makespan_min,makespan_matches,stored_weighted_arrival,recomputed_weighted_arrival,weighted_arrival_matches,stored_total_energy_wh,recomputed_total_energy_wh,energy_matches,route_validation_passed,all_checks_passed
+standard_makespan_priority,standard,makespan_priority,2,1,60.0608995117028,60.0608995117028,True,455.8328947450136,455.8328947450136,True,532.2190592312475,532.2190592312475,True,True,True
+standard_weighted_arrival_priority,standard,weighted_arrival_priority,1,1,62.10198711874971,62.10198711874971,True,415.70578015886025,415.70578015886025,True,566.5885865742736,566.5885865742736,True,True,True
+standard_balanced,standard,balanced,1,1,62.10198711874971,62.10198711874971,True,415.70578015886025,415.70578015886025,True,566.5885865742736,566.5885865742736,True,True,True
+uniqueness_only_makespan_priority,uniqueness_only,makespan_priority,2,2,60.0608995117028,60.0608995117028,True,455.8328947450136,455.8328947450136,True,532.2190592312475,532.2190592312475,True,True,True
+uniqueness_only_weighted_arrival_priority,uniqueness_only,weighted_arrival_priority,1,1,62.10198711874971,62.10198711874971,True,415.70578015886025,415.70578015886025,True,566.5885865742736,566.5885865742736,True,True,True
+uniqueness_only_balanced,uniqueness_only,balanced,1,4,61.62003284014063,61.62003284014063,True,416.4371697288378,416.4371697288378,True,566.5885865742736,566.5885865742736,True,True,True
+full_diversity_makespan_priority,full_diversity,makespan_priority,2,2,60.0608995117028,60.0608995117028,True,455.8328947450136,455.8328947450136,True,532.2190592312475,532.2190592312475,True,True,True
+full_diversity_weighted_arrival_priority,full_diversity,weighted_arrival_priority,1,1,62.10198711874971,62.10198711874971,True,415.70578015886025,415.70578015886025,True,566.5885865742736,566.5885865742736,True,True,True
+full_diversity_balanced,full_diversity,balanced,3,3,60.187082549270286,60.187082549270286,True,445.93069786025194,445.93069786025194,True,532.2190592312475,532.2190592312475,True,True,True
